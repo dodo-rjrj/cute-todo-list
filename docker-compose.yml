@@ -11,10 +11,10 @@ services:
     depends_on:
       - db
     environment:
-      - DB_HOST=db
-      - DB_NAME=todo_db
-      - DB_USER=root
-      - DB_PASS=rootpassword
+    - DB_HOST=${DB_HOST}
+    - DB_NAME=${DB_NAME}
+    - DB_USER=${DB_USER}
+    - DB_PASS=${DB_PASS}
 
   db:
     image: mysql:8.0

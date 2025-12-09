@@ -1,8 +1,8 @@
 <?php
-$host = getenv('DB_HOST') ?: 'db';
-$dbname = getenv('DB_NAME') ?: 'todo_db';
-$username = getenv('DB_USER') ?: 'root';
-$password = getenv('DB_PASS') ?: 'rootpassword';
+$host = getenv('DB_HOST');
+$dbname = getenv('DB_NAME');
+$username = getenv('DB_USER');
+$password = getenv('DB_PASS');
 
 $max_retries = 10;
 $retry = 0;
@@ -201,7 +201,7 @@ $level = floor($total_points / 50) + 1;
         }
         
         .task-item {
-            background: white;
+            background: rgba(161, 156, 156, 0.2);
             padding: 20px;
             border-radius: 20px;
             display: flex;
@@ -351,7 +351,7 @@ $level = floor($total_points / 50) + 1;
                         
                         <form method="POST" style="display: inline;">
                             <input type="hidden" name="task_id" value="<?= $task['id'] ?>">
-                            <button type="submit" name="delete_task" class="btn btn-delete" onclick="return confirm('Delete this quest?')">🗑️</button>
+                            <button type="submit" name="delete_task" class="btn btn-delete">🗑️</button>
                         </form>
                     </div>
                 <?php endforeach; ?>
